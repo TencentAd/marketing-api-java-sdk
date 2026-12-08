@@ -123,6 +123,9 @@ public class ComponentValue {
   @SerializedName("video_channels_content")
   private VideoChannelsContentComponent videoChannelsContent = null;
 
+  @SerializedName("audio")
+  private AudioComponent audio = null;
+
   @SerializedName("wechat_shop_activity")
   private WechatShopActivityComponent wechatShopActivity = null;
 
@@ -146,6 +149,12 @@ public class ComponentValue {
 
   @SerializedName("mdpa_description")
   private MdpaDescriptionComponent mdpaDescription = null;
+
+  @SerializedName("activity_card")
+  private ActivityCardComponent activityCard = null;
+
+  @SerializedName("brand_wall")
+  private BrandWallComponent brandWall = null;
 
   public ComponentValue title(TitleComponent title) {
     this.title = title;
@@ -793,6 +802,25 @@ public class ComponentValue {
     this.videoChannelsContent = videoChannelsContent;
   }
 
+  public ComponentValue audio(AudioComponent audio) {
+    this.audio = audio;
+    return this;
+  }
+
+  /**
+   * Get audio
+   *
+   * @return audio
+   */
+  @ApiModelProperty(value = "")
+  public AudioComponent getAudio() {
+    return audio;
+  }
+
+  public void setAudio(AudioComponent audio) {
+    this.audio = audio;
+  }
+
   public ComponentValue wechatShopActivity(WechatShopActivityComponent wechatShopActivity) {
     this.wechatShopActivity = wechatShopActivity;
     return this;
@@ -945,6 +973,44 @@ public class ComponentValue {
     this.mdpaDescription = mdpaDescription;
   }
 
+  public ComponentValue activityCard(ActivityCardComponent activityCard) {
+    this.activityCard = activityCard;
+    return this;
+  }
+
+  /**
+   * Get activityCard
+   *
+   * @return activityCard
+   */
+  @ApiModelProperty(value = "")
+  public ActivityCardComponent getActivityCard() {
+    return activityCard;
+  }
+
+  public void setActivityCard(ActivityCardComponent activityCard) {
+    this.activityCard = activityCard;
+  }
+
+  public ComponentValue brandWall(BrandWallComponent brandWall) {
+    this.brandWall = brandWall;
+    return this;
+  }
+
+  /**
+   * Get brandWall
+   *
+   * @return brandWall
+   */
+  @ApiModelProperty(value = "")
+  public BrandWallComponent getBrandWall() {
+    return brandWall;
+  }
+
+  public void setBrandWall(BrandWallComponent brandWall) {
+    this.brandWall = brandWall;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -988,6 +1054,7 @@ public class ComponentValue {
         && Objects.equals(this.miniCardLink, componentValue.miniCardLink)
         && Objects.equals(this.floatingZoneList, componentValue.floatingZoneList)
         && Objects.equals(this.videoChannelsContent, componentValue.videoChannelsContent)
+        && Objects.equals(this.audio, componentValue.audio)
         && Objects.equals(this.wechatShopActivity, componentValue.wechatShopActivity)
         && Objects.equals(this.wxgameDirectPage, componentValue.wxgameDirectPage)
         && Objects.equals(this.videoList, componentValue.videoList)
@@ -995,7 +1062,9 @@ public class ComponentValue {
         && Objects.equals(this.doctorCard, componentValue.doctorCard)
         && Objects.equals(this.rewardedBrowse, componentValue.rewardedBrowse)
         && Objects.equals(this.mdpaTitle, componentValue.mdpaTitle)
-        && Objects.equals(this.mdpaDescription, componentValue.mdpaDescription);
+        && Objects.equals(this.mdpaDescription, componentValue.mdpaDescription)
+        && Objects.equals(this.activityCard, componentValue.activityCard)
+        && Objects.equals(this.brandWall, componentValue.brandWall);
   }
 
   @Override
@@ -1035,6 +1104,7 @@ public class ComponentValue {
         miniCardLink,
         floatingZoneList,
         videoChannelsContent,
+        audio,
         wechatShopActivity,
         wxgameDirectPage,
         videoList,
@@ -1042,7 +1112,9 @@ public class ComponentValue {
         doctorCard,
         rewardedBrowse,
         mdpaTitle,
-        mdpaDescription);
+        mdpaDescription,
+        activityCard,
+        brandWall);
   }
 
   @Override

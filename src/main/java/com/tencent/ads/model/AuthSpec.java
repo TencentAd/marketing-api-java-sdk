@@ -32,6 +32,9 @@ public class AuthSpec {
   @SerializedName("auth_scope")
   private WechatAuthScope authScope = null;
 
+  @SerializedName("auth_sub_scope")
+  private WechatAuthSubScope authSubScope = null;
+
   public AuthSpec certificationList(List<Certification> certificationList) {
     this.certificationList = certificationList;
     return this;
@@ -97,6 +100,25 @@ public class AuthSpec {
     this.authScope = authScope;
   }
 
+  public AuthSpec authSubScope(WechatAuthSubScope authSubScope) {
+    this.authSubScope = authSubScope;
+    return this;
+  }
+
+  /**
+   * Get authSubScope
+   *
+   * @return authSubScope
+   */
+  @ApiModelProperty(value = "")
+  public WechatAuthSubScope getAuthSubScope() {
+    return authSubScope;
+  }
+
+  public void setAuthSubScope(WechatAuthSubScope authSubScope) {
+    this.authSubScope = authSubScope;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -108,12 +130,13 @@ public class AuthSpec {
     AuthSpec authSpec = (AuthSpec) o;
     return Objects.equals(this.certificationList, authSpec.certificationList)
         && Objects.equals(this.relationship, authSpec.relationship)
-        && Objects.equals(this.authScope, authSpec.authScope);
+        && Objects.equals(this.authScope, authSpec.authScope)
+        && Objects.equals(this.authSubScope, authSpec.authSubScope);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(certificationList, relationship, authScope);
+    return Objects.hash(certificationList, relationship, authScope, authSubScope);
   }
 
   @Override

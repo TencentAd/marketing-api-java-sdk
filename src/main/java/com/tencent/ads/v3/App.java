@@ -238,8 +238,15 @@ public class App {
   @Inject WechatChannelsAdAccountApiContainer wechatChannelsAdAccountApiContainer;
 
   @Inject
+  WechatChannelsAdAccountCancelLogoutQrcodeApiContainer
+      wechatChannelsAdAccountCancelLogoutQrcodeApiContainer;
+
+  @Inject
   WechatChannelsAdAccountCertificationFileApiContainer
       wechatChannelsAdAccountCertificationFileApiContainer;
+
+  @Inject
+  WechatChannelsAdAccountLogoutQrcodeApiContainer wechatChannelsAdAccountLogoutQrcodeApiContainer;
 
   @Inject
   WechatChannelsAdAccountValidationApiContainer wechatChannelsAdAccountValidationApiContainer;
@@ -268,6 +275,7 @@ public class App {
   @Inject WechatStoreProductItemsApiContainer wechatStoreProductItemsApiContainer;
   @Inject WecomCustomerAcquisitionLinkApiContainer wecomCustomerAcquisitionLinkApiContainer;
   @Inject WecomDepartmentUserApiContainer wecomDepartmentUserApiContainer;
+  @Inject WecomUseridToOpenuseridApiContainer wecomUseridToOpenuseridApiContainer;
   @Inject WildcardsApiContainer wildcardsApiContainer;
   @Inject WxGamePlayablePageApiContainer wxGamePlayablePageApiContainer;
   @Inject XijingComplexTemplateApiContainer xijingComplexTemplateApiContainer;
@@ -1114,9 +1122,18 @@ public class App {
     return wechatChannelsAdAccountApiContainer;
   }
 
+  public WechatChannelsAdAccountCancelLogoutQrcodeApiContainer
+      wechatChannelsAdAccountCancelLogoutQrcode() {
+    return wechatChannelsAdAccountCancelLogoutQrcodeApiContainer;
+  }
+
   public WechatChannelsAdAccountCertificationFileApiContainer
       wechatChannelsAdAccountCertificationFile() {
     return wechatChannelsAdAccountCertificationFileApiContainer;
+  }
+
+  public WechatChannelsAdAccountLogoutQrcodeApiContainer wechatChannelsAdAccountLogoutQrcode() {
+    return wechatChannelsAdAccountLogoutQrcodeApiContainer;
   }
 
   public WechatChannelsAdAccountValidationApiContainer wechatChannelsAdAccountValidation() {
@@ -1197,6 +1214,10 @@ public class App {
 
   public WecomDepartmentUserApiContainer wecomDepartmentUser() {
     return wecomDepartmentUserApiContainer;
+  }
+
+  public WecomUseridToOpenuseridApiContainer wecomUseridToOpenuserid() {
+    return wecomUseridToOpenuseridApiContainer;
   }
 
   public WildcardsApiContainer wildcards() {

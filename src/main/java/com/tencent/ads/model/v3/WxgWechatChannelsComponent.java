@@ -33,6 +33,9 @@ public class WxgWechatChannelsComponent {
   @SerializedName("component_uuid")
   private String componentUuid = null;
 
+  @SerializedName("component_sub_type")
+  private WechatChannelsComponentSubType componentSubType = null;
+
   public WxgWechatChannelsComponent componentType(WechatChannelsComponentType componentType) {
     this.componentType = componentType;
     return this;
@@ -109,6 +112,26 @@ public class WxgWechatChannelsComponent {
     this.componentUuid = componentUuid;
   }
 
+  public WxgWechatChannelsComponent componentSubType(
+      WechatChannelsComponentSubType componentSubType) {
+    this.componentSubType = componentSubType;
+    return this;
+  }
+
+  /**
+   * Get componentSubType
+   *
+   * @return componentSubType
+   */
+  @ApiModelProperty(value = "")
+  public WechatChannelsComponentSubType getComponentSubType() {
+    return componentSubType;
+  }
+
+  public void setComponentSubType(WechatChannelsComponentSubType componentSubType) {
+    this.componentSubType = componentSubType;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -121,12 +144,13 @@ public class WxgWechatChannelsComponent {
     return Objects.equals(this.componentType, wxgWechatChannelsComponent.componentType)
         && Objects.equals(this.icon, wxgWechatChannelsComponent.icon)
         && Objects.equals(this.wording, wxgWechatChannelsComponent.wording)
-        && Objects.equals(this.componentUuid, wxgWechatChannelsComponent.componentUuid);
+        && Objects.equals(this.componentUuid, wxgWechatChannelsComponent.componentUuid)
+        && Objects.equals(this.componentSubType, wxgWechatChannelsComponent.componentSubType);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(componentType, icon, wording, componentUuid);
+    return Objects.hash(componentType, icon, wording, componentUuid, componentSubType);
   }
 
   @Override

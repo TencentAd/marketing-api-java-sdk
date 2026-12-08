@@ -16,6 +16,8 @@ import com.google.gson.Gson;
 import com.google.gson.annotations.SerializedName;
 import io.swagger.annotations.ApiModel;
 import io.swagger.annotations.ApiModelProperty;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Objects;
 
 /** 小游戏落地页信息 */
@@ -26,6 +28,9 @@ public class WechatMiniGamePageSpec {
 
   @SerializedName("mini_game_id")
   private String miniGameId = null;
+
+  @SerializedName("play_box_info")
+  private List<PlayBoxInfoStruct> playBoxInfo = null;
 
   public WechatMiniGamePageSpec miniGameTrackingParameter(String miniGameTrackingParameter) {
     this.miniGameTrackingParameter = miniGameTrackingParameter;
@@ -65,6 +70,33 @@ public class WechatMiniGamePageSpec {
     this.miniGameId = miniGameId;
   }
 
+  public WechatMiniGamePageSpec playBoxInfo(List<PlayBoxInfoStruct> playBoxInfo) {
+    this.playBoxInfo = playBoxInfo;
+    return this;
+  }
+
+  public WechatMiniGamePageSpec addPlayBoxInfoItem(PlayBoxInfoStruct playBoxInfoItem) {
+    if (this.playBoxInfo == null) {
+      this.playBoxInfo = new ArrayList<PlayBoxInfoStruct>();
+    }
+    this.playBoxInfo.add(playBoxInfoItem);
+    return this;
+  }
+
+  /**
+   * Get playBoxInfo
+   *
+   * @return playBoxInfo
+   */
+  @ApiModelProperty(value = "")
+  public List<PlayBoxInfoStruct> getPlayBoxInfo() {
+    return playBoxInfo;
+  }
+
+  public void setPlayBoxInfo(List<PlayBoxInfoStruct> playBoxInfo) {
+    this.playBoxInfo = playBoxInfo;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -76,12 +108,13 @@ public class WechatMiniGamePageSpec {
     WechatMiniGamePageSpec wechatMiniGamePageSpec = (WechatMiniGamePageSpec) o;
     return Objects.equals(
             this.miniGameTrackingParameter, wechatMiniGamePageSpec.miniGameTrackingParameter)
-        && Objects.equals(this.miniGameId, wechatMiniGamePageSpec.miniGameId);
+        && Objects.equals(this.miniGameId, wechatMiniGamePageSpec.miniGameId)
+        && Objects.equals(this.playBoxInfo, wechatMiniGamePageSpec.playBoxInfo);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(miniGameTrackingParameter, miniGameId);
+    return Objects.hash(miniGameTrackingParameter, miniGameId, playBoxInfo);
   }
 
   @Override

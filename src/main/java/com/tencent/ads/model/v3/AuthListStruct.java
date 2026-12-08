@@ -80,6 +80,9 @@ public class AuthListStruct {
   @SerializedName("authorization_agreement")
   private String authorizationAgreement = null;
 
+  @SerializedName("authorization_sub_scope")
+  private WechatChannelsAuthSubScope authorizationSubScope = null;
+
   public AuthListStruct wechatChannelsAccountName(String wechatChannelsAccountName) {
     this.wechatChannelsAccountName = wechatChannelsAccountName;
     return this;
@@ -449,6 +452,25 @@ public class AuthListStruct {
     this.authorizationAgreement = authorizationAgreement;
   }
 
+  public AuthListStruct authorizationSubScope(WechatChannelsAuthSubScope authorizationSubScope) {
+    this.authorizationSubScope = authorizationSubScope;
+    return this;
+  }
+
+  /**
+   * Get authorizationSubScope
+   *
+   * @return authorizationSubScope
+   */
+  @ApiModelProperty(value = "")
+  public WechatChannelsAuthSubScope getAuthorizationSubScope() {
+    return authorizationSubScope;
+  }
+
+  public void setAuthorizationSubScope(WechatChannelsAuthSubScope authorizationSubScope) {
+    this.authorizationSubScope = authorizationSubScope;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -476,7 +498,8 @@ public class AuthListStruct {
         && Objects.equals(this.createdSourceList, authListStruct.createdSourceList)
         && Objects.equals(this.authorizationQrCodeUrl, authListStruct.authorizationQrCodeUrl)
         && Objects.equals(this.authorizationExpiredTime, authListStruct.authorizationExpiredTime)
-        && Objects.equals(this.authorizationAgreement, authListStruct.authorizationAgreement);
+        && Objects.equals(this.authorizationAgreement, authListStruct.authorizationAgreement)
+        && Objects.equals(this.authorizationSubScope, authListStruct.authorizationSubScope);
   }
 
   @Override
@@ -500,7 +523,8 @@ public class AuthListStruct {
         createdSourceList,
         authorizationQrCodeUrl,
         authorizationExpiredTime,
-        authorizationAgreement);
+        authorizationAgreement,
+        authorizationSubScope);
   }
 
   @Override

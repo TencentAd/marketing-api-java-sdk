@@ -155,6 +155,12 @@ public class CreativeComponents {
   @SerializedName("mdpa_description")
   private List<MdpaDescriptionComponent> mdpaDescription = null;
 
+  @SerializedName("activity_card")
+  private List<ActivityCardComponent> activityCard = null;
+
+  @SerializedName("brand_wall")
+  private List<BrandWallComponent> brandWall = null;
+
   public CreativeComponents title(List<TitleComponent> title) {
     this.title = title;
     return this;
@@ -1354,6 +1360,60 @@ public class CreativeComponents {
     this.mdpaDescription = mdpaDescription;
   }
 
+  public CreativeComponents activityCard(List<ActivityCardComponent> activityCard) {
+    this.activityCard = activityCard;
+    return this;
+  }
+
+  public CreativeComponents addActivityCardItem(ActivityCardComponent activityCardItem) {
+    if (this.activityCard == null) {
+      this.activityCard = new ArrayList<ActivityCardComponent>();
+    }
+    this.activityCard.add(activityCardItem);
+    return this;
+  }
+
+  /**
+   * Get activityCard
+   *
+   * @return activityCard
+   */
+  @ApiModelProperty(value = "")
+  public List<ActivityCardComponent> getActivityCard() {
+    return activityCard;
+  }
+
+  public void setActivityCard(List<ActivityCardComponent> activityCard) {
+    this.activityCard = activityCard;
+  }
+
+  public CreativeComponents brandWall(List<BrandWallComponent> brandWall) {
+    this.brandWall = brandWall;
+    return this;
+  }
+
+  public CreativeComponents addBrandWallItem(BrandWallComponent brandWallItem) {
+    if (this.brandWall == null) {
+      this.brandWall = new ArrayList<BrandWallComponent>();
+    }
+    this.brandWall.add(brandWallItem);
+    return this;
+  }
+
+  /**
+   * Get brandWall
+   *
+   * @return brandWall
+   */
+  @ApiModelProperty(value = "")
+  public List<BrandWallComponent> getBrandWall() {
+    return brandWall;
+  }
+
+  public void setBrandWall(List<BrandWallComponent> brandWall) {
+    this.brandWall = brandWall;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -1406,7 +1466,9 @@ public class CreativeComponents {
         && Objects.equals(this.rewardedBrowse, creativeComponents.rewardedBrowse)
         && Objects.equals(this.channelsBrand, creativeComponents.channelsBrand)
         && Objects.equals(this.mdpaTitle, creativeComponents.mdpaTitle)
-        && Objects.equals(this.mdpaDescription, creativeComponents.mdpaDescription);
+        && Objects.equals(this.mdpaDescription, creativeComponents.mdpaDescription)
+        && Objects.equals(this.activityCard, creativeComponents.activityCard)
+        && Objects.equals(this.brandWall, creativeComponents.brandWall);
   }
 
   @Override
@@ -1455,7 +1517,9 @@ public class CreativeComponents {
         rewardedBrowse,
         channelsBrand,
         mdpaTitle,
-        mdpaDescription);
+        mdpaDescription,
+        activityCard,
+        brandWall);
   }
 
   @Override

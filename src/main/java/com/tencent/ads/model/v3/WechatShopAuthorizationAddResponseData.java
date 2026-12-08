@@ -37,6 +37,9 @@ public class WechatShopAuthorizationAddResponseData {
   @SerializedName("wechat_channels_shop_name")
   private String wechatChannelsShopName = null;
 
+  @SerializedName("wechat_channels_agreement_url")
+  private String wechatChannelsAgreementUrl = null;
+
   public WechatShopAuthorizationAddResponseData authorizationId(Long authorizationId) {
     this.authorizationId = authorizationId;
     return this;
@@ -156,6 +159,26 @@ public class WechatShopAuthorizationAddResponseData {
     this.wechatChannelsShopName = wechatChannelsShopName;
   }
 
+  public WechatShopAuthorizationAddResponseData wechatChannelsAgreementUrl(
+      String wechatChannelsAgreementUrl) {
+    this.wechatChannelsAgreementUrl = wechatChannelsAgreementUrl;
+    return this;
+  }
+
+  /**
+   * Get wechatChannelsAgreementUrl
+   *
+   * @return wechatChannelsAgreementUrl
+   */
+  @ApiModelProperty(value = "")
+  public String getWechatChannelsAgreementUrl() {
+    return wechatChannelsAgreementUrl;
+  }
+
+  public void setWechatChannelsAgreementUrl(String wechatChannelsAgreementUrl) {
+    this.wechatChannelsAgreementUrl = wechatChannelsAgreementUrl;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -182,7 +205,10 @@ public class WechatShopAuthorizationAddResponseData {
             wechatShopAuthorizationAddResponseData.authorizationAgreement)
         && Objects.equals(
             this.wechatChannelsShopName,
-            wechatShopAuthorizationAddResponseData.wechatChannelsShopName);
+            wechatShopAuthorizationAddResponseData.wechatChannelsShopName)
+        && Objects.equals(
+            this.wechatChannelsAgreementUrl,
+            wechatShopAuthorizationAddResponseData.wechatChannelsAgreementUrl);
   }
 
   @Override
@@ -193,7 +219,8 @@ public class WechatShopAuthorizationAddResponseData {
         authorizationQrcodeExpiredTime,
         authorizationDescription,
         authorizationAgreement,
-        wechatChannelsShopName);
+        wechatChannelsShopName,
+        wechatChannelsAgreementUrl);
   }
 
   @Override

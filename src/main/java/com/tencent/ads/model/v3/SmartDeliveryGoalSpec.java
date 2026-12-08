@@ -177,6 +177,10 @@ public class SmartDeliveryGoalSpec {
   @SerializedName("qyt_collect_spec")
   private SmartDeliveryGoalQytSpec qytCollectSpec = null;
 
+  @SerializedName("wechat_store_first_twenty_four_hour_order_roi_spec")
+  private SmartDeliveryGoalWechatStoreFirstTwentyFourHourOrderRoiSpec
+      wechatStoreFirstTwentyFourHourOrderRoiSpec = null;
+
   public SmartDeliveryGoalSpec longTermRoiSpec(SmartDeliveryGoalLongTermRoiSpec longTermRoiSpec) {
     this.longTermRoiSpec = longTermRoiSpec;
     return this;
@@ -1173,6 +1177,30 @@ public class SmartDeliveryGoalSpec {
     this.qytCollectSpec = qytCollectSpec;
   }
 
+  public SmartDeliveryGoalSpec wechatStoreFirstTwentyFourHourOrderRoiSpec(
+      SmartDeliveryGoalWechatStoreFirstTwentyFourHourOrderRoiSpec
+          wechatStoreFirstTwentyFourHourOrderRoiSpec) {
+    this.wechatStoreFirstTwentyFourHourOrderRoiSpec = wechatStoreFirstTwentyFourHourOrderRoiSpec;
+    return this;
+  }
+
+  /**
+   * Get wechatStoreFirstTwentyFourHourOrderRoiSpec
+   *
+   * @return wechatStoreFirstTwentyFourHourOrderRoiSpec
+   */
+  @ApiModelProperty(value = "")
+  public SmartDeliveryGoalWechatStoreFirstTwentyFourHourOrderRoiSpec
+      getWechatStoreFirstTwentyFourHourOrderRoiSpec() {
+    return wechatStoreFirstTwentyFourHourOrderRoiSpec;
+  }
+
+  public void setWechatStoreFirstTwentyFourHourOrderRoiSpec(
+      SmartDeliveryGoalWechatStoreFirstTwentyFourHourOrderRoiSpec
+          wechatStoreFirstTwentyFourHourOrderRoiSpec) {
+    this.wechatStoreFirstTwentyFourHourOrderRoiSpec = wechatStoreFirstTwentyFourHourOrderRoiSpec;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -1270,7 +1298,10 @@ public class SmartDeliveryGoalSpec {
             this.wechatStoreNetProfitRoiSpec, smartDeliveryGoalSpec.wechatStoreNetProfitRoiSpec)
         && Objects.equals(
             this.wechatStoreNetProfitSpec, smartDeliveryGoalSpec.wechatStoreNetProfitSpec)
-        && Objects.equals(this.qytCollectSpec, smartDeliveryGoalSpec.qytCollectSpec);
+        && Objects.equals(this.qytCollectSpec, smartDeliveryGoalSpec.qytCollectSpec)
+        && Objects.equals(
+            this.wechatStoreFirstTwentyFourHourOrderRoiSpec,
+            smartDeliveryGoalSpec.wechatStoreFirstTwentyFourHourOrderRoiSpec);
   }
 
   @Override
@@ -1323,7 +1354,8 @@ public class SmartDeliveryGoalSpec {
         qytNetProfitRoiSpec,
         wechatStoreNetProfitRoiSpec,
         wechatStoreNetProfitSpec,
-        qytCollectSpec);
+        qytCollectSpec,
+        wechatStoreFirstTwentyFourHourOrderRoiSpec);
   }
 
   @Override

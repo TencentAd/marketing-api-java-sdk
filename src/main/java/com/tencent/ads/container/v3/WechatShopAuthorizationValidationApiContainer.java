@@ -20,6 +20,7 @@ import com.tencent.ads.anno.*;
 import com.tencent.ads.api.v3.WechatShopAuthorizationValidationApi;
 import com.tencent.ads.exception.TencentAdsResponseException;
 import com.tencent.ads.model.v3.WechatShopAuthorizationValidationGetResponse;
+import com.tencent.ads.model.v3.WechatShopAuthorizationValidationGetResponseData;
 import java.util.List;
 
 public class WechatShopAuthorizationValidationApiContainer extends ApiContainer {
@@ -36,14 +37,13 @@ public class WechatShopAuthorizationValidationApiContainer extends ApiContainer 
    * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
    *     response body
    */
-  public WechatShopAuthorizationValidationGetResponse wechatShopAuthorizationValidationGet(
+  public WechatShopAuthorizationValidationGetResponseData wechatShopAuthorizationValidationGet(
       Long accountId, String wechatChannelsShopId, List<String> fields, Pair... headerPair)
       throws ApiException, TencentAdsResponseException {
     WechatShopAuthorizationValidationGetResponse resp =
         api.wechatShopAuthorizationValidationGet(
             accountId, wechatChannelsShopId, fields, headerPair);
     handleResponse(gson.toJson(resp));
-
-    return resp;
+    return resp.getData();
   }
 }

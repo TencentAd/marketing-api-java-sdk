@@ -54,6 +54,9 @@ public class AuthListStruct {
   @SerializedName("is_ad_acct")
   private Boolean isAdAcct = null;
 
+  @SerializedName("auth_sub_scope")
+  private WechatAuthSubScope authSubScope = null;
+
   public AuthListStruct promotedObjectName(String promotedObjectName) {
     this.promotedObjectName = promotedObjectName;
     return this;
@@ -263,6 +266,25 @@ public class AuthListStruct {
     this.isAdAcct = isAdAcct;
   }
 
+  public AuthListStruct authSubScope(WechatAuthSubScope authSubScope) {
+    this.authSubScope = authSubScope;
+    return this;
+  }
+
+  /**
+   * Get authSubScope
+   *
+   * @return authSubScope
+   */
+  @ApiModelProperty(value = "")
+  public WechatAuthSubScope getAuthSubScope() {
+    return authSubScope;
+  }
+
+  public void setAuthSubScope(WechatAuthSubScope authSubScope) {
+    this.authSubScope = authSubScope;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -282,7 +304,8 @@ public class AuthListStruct {
         && Objects.equals(this.auditMsg, authListStruct.auditMsg)
         && Objects.equals(this.authType, authListStruct.authType)
         && Objects.equals(this.authScope, authListStruct.authScope)
-        && Objects.equals(this.isAdAcct, authListStruct.isAdAcct);
+        && Objects.equals(this.isAdAcct, authListStruct.isAdAcct)
+        && Objects.equals(this.authSubScope, authListStruct.authSubScope);
   }
 
   @Override
@@ -298,7 +321,8 @@ public class AuthListStruct {
         auditMsg,
         authType,
         authScope,
-        isAdAcct);
+        isAdAcct,
+        authSubScope);
   }
 
   @Override

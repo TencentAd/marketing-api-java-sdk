@@ -29,7 +29,9 @@ public enum PlotType {
 
   MULTI_PACKET("MULTI_PACKET"),
 
-  GIFT_STORY("GIFT_STORY");
+  GIFT_STORY("GIFT_STORY"),
+
+  CNY_GREETING_AD("CNY_GREETING_AD");
 
   private String value;
 

@@ -99,7 +99,9 @@ public enum CalcStatus {
 
   PRE_LOCK("STATUS_PRE_LOCK"),
 
-  CANCEL("STATUS_CANCEL");
+  CANCEL("STATUS_CANCEL"),
+
+  PART_APPROVED("STATUS_PART_APPROVED");
 
   private String value;
 

@@ -2730,6 +2730,9 @@ public class ReportStruct {
   @SerializedName("mix_income_roi")
   private Double mixIncomeRoi = null;
 
+  @SerializedName("slider_uv")
+  private Long sliderUv = null;
+
   @SerializedName("adgroup_id")
   private Long adgroupId = null;
 
@@ -19992,6 +19995,25 @@ public class ReportStruct {
     this.mixIncomeRoi = mixIncomeRoi;
   }
 
+  public ReportStruct sliderUv(Long sliderUv) {
+    this.sliderUv = sliderUv;
+    return this;
+  }
+
+  /**
+   * Get sliderUv
+   *
+   * @return sliderUv
+   */
+  @ApiModelProperty(value = "")
+  public Long getSliderUv() {
+    return sliderUv;
+  }
+
+  public void setSliderUv(Long sliderUv) {
+    this.sliderUv = sliderUv;
+  }
+
   public ReportStruct adgroupId(Long adgroupId) {
     this.adgroupId = adgroupId;
     return this;
@@ -21562,6 +21584,7 @@ public class ReportStruct {
         && Objects.equals(this.mixIncomeRoi7d, reportStruct.mixIncomeRoi7d)
         && Objects.equals(this.mixIncomeRoi14d, reportStruct.mixIncomeRoi14d)
         && Objects.equals(this.mixIncomeRoi, reportStruct.mixIncomeRoi)
+        && Objects.equals(this.sliderUv, reportStruct.sliderUv)
         && Objects.equals(this.adgroupId, reportStruct.adgroupId)
         && Objects.equals(this.adgroupName, reportStruct.adgroupName)
         && Objects.equals(this.dynamicCreativeId, reportStruct.dynamicCreativeId)
@@ -22498,6 +22521,7 @@ public class ReportStruct {
         mixIncomeRoi7d,
         mixIncomeRoi14d,
         mixIncomeRoi,
+        sliderUv,
         adgroupId,
         adgroupName,
         dynamicCreativeId,

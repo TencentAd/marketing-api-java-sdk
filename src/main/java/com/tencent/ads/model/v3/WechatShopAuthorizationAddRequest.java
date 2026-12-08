@@ -28,6 +28,9 @@ public class WechatShopAuthorizationAddRequest {
   @SerializedName("authorization_ttl")
   private Long authorizationTtl = null;
 
+  @SerializedName("auto_auth_same_corp_channels")
+  private Boolean autoAuthSameCorpChannels = null;
+
   public WechatShopAuthorizationAddRequest accountId(Long accountId) {
     this.accountId = accountId;
     return this;
@@ -85,6 +88,26 @@ public class WechatShopAuthorizationAddRequest {
     this.authorizationTtl = authorizationTtl;
   }
 
+  public WechatShopAuthorizationAddRequest autoAuthSameCorpChannels(
+      Boolean autoAuthSameCorpChannels) {
+    this.autoAuthSameCorpChannels = autoAuthSameCorpChannels;
+    return this;
+  }
+
+  /**
+   * Get autoAuthSameCorpChannels
+   *
+   * @return autoAuthSameCorpChannels
+   */
+  @ApiModelProperty(value = "")
+  public Boolean isAutoAuthSameCorpChannels() {
+    return autoAuthSameCorpChannels;
+  }
+
+  public void setAutoAuthSameCorpChannels(Boolean autoAuthSameCorpChannels) {
+    this.autoAuthSameCorpChannels = autoAuthSameCorpChannels;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -98,13 +121,16 @@ public class WechatShopAuthorizationAddRequest {
     return Objects.equals(this.accountId, wechatShopAuthorizationAddRequest.accountId)
         && Objects.equals(
             this.wechatChannelsShopName, wechatShopAuthorizationAddRequest.wechatChannelsShopName)
+        && Objects.equals(this.authorizationTtl, wechatShopAuthorizationAddRequest.authorizationTtl)
         && Objects.equals(
-            this.authorizationTtl, wechatShopAuthorizationAddRequest.authorizationTtl);
+            this.autoAuthSameCorpChannels,
+            wechatShopAuthorizationAddRequest.autoAuthSameCorpChannels);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(accountId, wechatChannelsShopName, authorizationTtl);
+    return Objects.hash(
+        accountId, wechatChannelsShopName, authorizationTtl, autoAuthSameCorpChannels);
   }
 
   @Override

@@ -28,6 +28,9 @@ public class OnlinePreviewQrcodeGetResponseData {
   @SerializedName("user_id_type")
   private ViewerIdType userIdType = null;
 
+  @SerializedName("tips")
+  private String tips = null;
+
   public OnlinePreviewQrcodeGetResponseData qrcodeUrl(String qrcodeUrl) {
     this.qrcodeUrl = qrcodeUrl;
     return this;
@@ -85,6 +88,25 @@ public class OnlinePreviewQrcodeGetResponseData {
     this.userIdType = userIdType;
   }
 
+  public OnlinePreviewQrcodeGetResponseData tips(String tips) {
+    this.tips = tips;
+    return this;
+  }
+
+  /**
+   * Get tips
+   *
+   * @return tips
+   */
+  @ApiModelProperty(value = "")
+  public String getTips() {
+    return tips;
+  }
+
+  public void setTips(String tips) {
+    this.tips = tips;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -97,12 +119,13 @@ public class OnlinePreviewQrcodeGetResponseData {
         (OnlinePreviewQrcodeGetResponseData) o;
     return Objects.equals(this.qrcodeUrl, onlinePreviewQrcodeGetResponseData.qrcodeUrl)
         && Objects.equals(this.expirationTime, onlinePreviewQrcodeGetResponseData.expirationTime)
-        && Objects.equals(this.userIdType, onlinePreviewQrcodeGetResponseData.userIdType);
+        && Objects.equals(this.userIdType, onlinePreviewQrcodeGetResponseData.userIdType)
+        && Objects.equals(this.tips, onlinePreviewQrcodeGetResponseData.tips);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(qrcodeUrl, expirationTime, userIdType);
+    return Objects.hash(qrcodeUrl, expirationTime, userIdType, tips);
   }
 
   @Override

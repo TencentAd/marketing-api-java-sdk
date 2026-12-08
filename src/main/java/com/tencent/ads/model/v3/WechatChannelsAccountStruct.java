@@ -72,6 +72,9 @@ public class WechatChannelsAccountStruct {
   @SerializedName("authorization_status")
   private WechatChannelsAuthStatus authorizationStatus = null;
 
+  @SerializedName("authorization_sub_scope")
+  private WechatChannelsAuthSubScope authorizationSubScope = null;
+
   public WechatChannelsAccountStruct wechatChannelsAccountId(String wechatChannelsAccountId) {
     this.wechatChannelsAccountId = wechatChannelsAccountId;
     return this;
@@ -397,6 +400,26 @@ public class WechatChannelsAccountStruct {
     this.authorizationStatus = authorizationStatus;
   }
 
+  public WechatChannelsAccountStruct authorizationSubScope(
+      WechatChannelsAuthSubScope authorizationSubScope) {
+    this.authorizationSubScope = authorizationSubScope;
+    return this;
+  }
+
+  /**
+   * Get authorizationSubScope
+   *
+   * @return authorizationSubScope
+   */
+  @ApiModelProperty(value = "")
+  public WechatChannelsAuthSubScope getAuthorizationSubScope() {
+    return authorizationSubScope;
+  }
+
+  public void setAuthorizationSubScope(WechatChannelsAuthSubScope authorizationSubScope) {
+    this.authorizationSubScope = authorizationSubScope;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -428,8 +451,9 @@ public class WechatChannelsAccountStruct {
         && Objects.equals(this.authorizationTtl, wechatChannelsAccountStruct.authorizationTtl)
         && Objects.equals(this.isDisable, wechatChannelsAccountStruct.isDisable)
         && Objects.equals(this.disableMessage, wechatChannelsAccountStruct.disableMessage)
+        && Objects.equals(this.authorizationStatus, wechatChannelsAccountStruct.authorizationStatus)
         && Objects.equals(
-            this.authorizationStatus, wechatChannelsAccountStruct.authorizationStatus);
+            this.authorizationSubScope, wechatChannelsAccountStruct.authorizationSubScope);
   }
 
   @Override
@@ -451,7 +475,8 @@ public class WechatChannelsAccountStruct {
         authorizationTtl,
         isDisable,
         disableMessage,
-        authorizationStatus);
+        authorizationStatus,
+        authorizationSubScope);
   }
 
   @Override

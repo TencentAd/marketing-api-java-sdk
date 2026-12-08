@@ -123,6 +123,9 @@ public class VideosGetListStruct {
   @SerializedName("aigc_flag")
   private AigcFlag aigcFlag = null;
 
+  @SerializedName("ai_declaration")
+  private AiDeclaration aiDeclaration = null;
+
   @SerializedName("cover_id")
   private String coverId = null;
 
@@ -772,6 +775,25 @@ public class VideosGetListStruct {
     this.aigcFlag = aigcFlag;
   }
 
+  public VideosGetListStruct aiDeclaration(AiDeclaration aiDeclaration) {
+    this.aiDeclaration = aiDeclaration;
+    return this;
+  }
+
+  /**
+   * Get aiDeclaration
+   *
+   * @return aiDeclaration
+   */
+  @ApiModelProperty(value = "")
+  public AiDeclaration getAiDeclaration() {
+    return aiDeclaration;
+  }
+
+  public void setAiDeclaration(AiDeclaration aiDeclaration) {
+    this.aiDeclaration = aiDeclaration;
+  }
+
   public VideosGetListStruct coverId(String coverId) {
     this.coverId = coverId;
     return this;
@@ -836,6 +858,7 @@ public class VideosGetListStruct {
         && Objects.equals(this.status, videosGetListStruct.status)
         && Objects.equals(this.similarityStatus, videosGetListStruct.similarityStatus)
         && Objects.equals(this.aigcFlag, videosGetListStruct.aigcFlag)
+        && Objects.equals(this.aiDeclaration, videosGetListStruct.aiDeclaration)
         && Objects.equals(this.coverId, videosGetListStruct.coverId);
   }
 
@@ -876,6 +899,7 @@ public class VideosGetListStruct {
         status,
         similarityStatus,
         aigcFlag,
+        aiDeclaration,
         coverId);
   }
 

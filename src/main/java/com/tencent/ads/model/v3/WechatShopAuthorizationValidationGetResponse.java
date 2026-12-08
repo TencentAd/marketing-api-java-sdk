@@ -33,6 +33,9 @@ public class WechatShopAuthorizationValidationGetResponse {
   @SerializedName("errors")
   private List<ApiErrorStruct> errors = null;
 
+  @SerializedName("data")
+  private WechatShopAuthorizationValidationGetResponseData data = null;
+
   public WechatShopAuthorizationValidationGetResponse code(Long code) {
     this.code = code;
     return this;
@@ -117,6 +120,26 @@ public class WechatShopAuthorizationValidationGetResponse {
     this.errors = errors;
   }
 
+  public WechatShopAuthorizationValidationGetResponse data(
+      WechatShopAuthorizationValidationGetResponseData data) {
+    this.data = data;
+    return this;
+  }
+
+  /**
+   * Get data
+   *
+   * @return data
+   */
+  @ApiModelProperty(value = "")
+  public WechatShopAuthorizationValidationGetResponseData getData() {
+    return data;
+  }
+
+  public void setData(WechatShopAuthorizationValidationGetResponseData data) {
+    this.data = data;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -130,12 +153,13 @@ public class WechatShopAuthorizationValidationGetResponse {
     return Objects.equals(this.code, wechatShopAuthorizationValidationGetResponse.code)
         && Objects.equals(this.message, wechatShopAuthorizationValidationGetResponse.message)
         && Objects.equals(this.messageCn, wechatShopAuthorizationValidationGetResponse.messageCn)
-        && Objects.equals(this.errors, wechatShopAuthorizationValidationGetResponse.errors);
+        && Objects.equals(this.errors, wechatShopAuthorizationValidationGetResponse.errors)
+        && Objects.equals(this.data, wechatShopAuthorizationValidationGetResponse.data);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(code, message, messageCn, errors);
+    return Objects.hash(code, message, messageCn, errors, data);
   }
 
   @Override

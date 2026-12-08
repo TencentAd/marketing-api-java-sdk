@@ -147,6 +147,9 @@ public class AdgroupsUpdateRequest {
   @SerializedName("smart_coupon_mode")
   private SmartCouponMode smartCouponMode = null;
 
+  @SerializedName("nine_images_expansion")
+  private NineImagesExpansion nineImagesExpansion = null;
+
   public AdgroupsUpdateRequest accountId(Long accountId) {
     this.accountId = accountId;
     return this;
@@ -968,6 +971,25 @@ public class AdgroupsUpdateRequest {
     this.smartCouponMode = smartCouponMode;
   }
 
+  public AdgroupsUpdateRequest nineImagesExpansion(NineImagesExpansion nineImagesExpansion) {
+    this.nineImagesExpansion = nineImagesExpansion;
+    return this;
+  }
+
+  /**
+   * Get nineImagesExpansion
+   *
+   * @return nineImagesExpansion
+   */
+  @ApiModelProperty(value = "")
+  public NineImagesExpansion getNineImagesExpansion() {
+    return nineImagesExpansion;
+  }
+
+  public void setNineImagesExpansion(NineImagesExpansion nineImagesExpansion) {
+    this.nineImagesExpansion = nineImagesExpansion;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -1031,7 +1053,8 @@ public class AdgroupsUpdateRequest {
         && Objects.equals(this.customCostRoiCap, adgroupsUpdateRequest.customCostRoiCap)
         && Objects.equals(this.industryValueExplore, adgroupsUpdateRequest.industryValueExplore)
         && Objects.equals(this.smartTargetingMode, adgroupsUpdateRequest.smartTargetingMode)
-        && Objects.equals(this.smartCouponMode, adgroupsUpdateRequest.smartCouponMode);
+        && Objects.equals(this.smartCouponMode, adgroupsUpdateRequest.smartCouponMode)
+        && Objects.equals(this.nineImagesExpansion, adgroupsUpdateRequest.nineImagesExpansion);
   }
 
   @Override
@@ -1078,7 +1101,8 @@ public class AdgroupsUpdateRequest {
         customCostRoiCap,
         industryValueExplore,
         smartTargetingMode,
-        smartCouponMode);
+        smartCouponMode,
+        nineImagesExpansion);
   }
 
   @Override

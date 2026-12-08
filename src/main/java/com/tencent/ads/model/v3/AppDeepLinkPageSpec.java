@@ -48,6 +48,9 @@ public class AppDeepLinkPageSpec {
   @SerializedName("deep_link_url")
   private String deepLinkUrl = null;
 
+  @SerializedName("secondary_app_deep_link_data")
+  private SecondaryAppDeepLinkStruct secondaryAppDeepLinkData = null;
+
   public AppDeepLinkPageSpec androidDeepLinkAppId(String androidDeepLinkAppId) {
     this.androidDeepLinkAppId = androidDeepLinkAppId;
     return this;
@@ -219,6 +222,26 @@ public class AppDeepLinkPageSpec {
     this.deepLinkUrl = deepLinkUrl;
   }
 
+  public AppDeepLinkPageSpec secondaryAppDeepLinkData(
+      SecondaryAppDeepLinkStruct secondaryAppDeepLinkData) {
+    this.secondaryAppDeepLinkData = secondaryAppDeepLinkData;
+    return this;
+  }
+
+  /**
+   * Get secondaryAppDeepLinkData
+   *
+   * @return secondaryAppDeepLinkData
+   */
+  @ApiModelProperty(value = "")
+  public SecondaryAppDeepLinkStruct getSecondaryAppDeepLinkData() {
+    return secondaryAppDeepLinkData;
+  }
+
+  public void setSecondaryAppDeepLinkData(SecondaryAppDeepLinkStruct secondaryAppDeepLinkData) {
+    this.secondaryAppDeepLinkData = secondaryAppDeepLinkData;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -239,7 +262,9 @@ public class AppDeepLinkPageSpec {
             this.mpaIosDeepLinkWildcardUrl, appDeepLinkPageSpec.mpaIosDeepLinkWildcardUrl)
         && Objects.equals(
             this.mpaUniversalLinkWildcardUrl, appDeepLinkPageSpec.mpaUniversalLinkWildcardUrl)
-        && Objects.equals(this.deepLinkUrl, appDeepLinkPageSpec.deepLinkUrl);
+        && Objects.equals(this.deepLinkUrl, appDeepLinkPageSpec.deepLinkUrl)
+        && Objects.equals(
+            this.secondaryAppDeepLinkData, appDeepLinkPageSpec.secondaryAppDeepLinkData);
   }
 
   @Override
@@ -253,7 +278,8 @@ public class AppDeepLinkPageSpec {
         mpaAndroidDeepLinkWildcardUrl,
         mpaIosDeepLinkWildcardUrl,
         mpaUniversalLinkWildcardUrl,
-        deepLinkUrl);
+        deepLinkUrl,
+        secondaryAppDeepLinkData);
   }
 
   @Override

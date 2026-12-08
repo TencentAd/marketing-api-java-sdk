@@ -222,6 +222,9 @@ public class AdgroupsAddRequest {
   @SerializedName("is_smart_delivery_upgrade_project")
   private Boolean isSmartDeliveryUpgradeProject = null;
 
+  @SerializedName("nine_images_expansion")
+  private NineImagesExpansion nineImagesExpansion = null;
+
   public AdgroupsAddRequest accountId(Long accountId) {
     this.accountId = accountId;
     return this;
@@ -1535,6 +1538,25 @@ public class AdgroupsAddRequest {
     this.isSmartDeliveryUpgradeProject = isSmartDeliveryUpgradeProject;
   }
 
+  public AdgroupsAddRequest nineImagesExpansion(NineImagesExpansion nineImagesExpansion) {
+    this.nineImagesExpansion = nineImagesExpansion;
+    return this;
+  }
+
+  /**
+   * Get nineImagesExpansion
+   *
+   * @return nineImagesExpansion
+   */
+  @ApiModelProperty(value = "")
+  public NineImagesExpansion getNineImagesExpansion() {
+    return nineImagesExpansion;
+  }
+
+  public void setNineImagesExpansion(NineImagesExpansion nineImagesExpansion) {
+    this.nineImagesExpansion = nineImagesExpansion;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -1621,7 +1643,8 @@ public class AdgroupsAddRequest {
         && Objects.equals(this.smartTargetingMode, adgroupsAddRequest.smartTargetingMode)
         && Objects.equals(this.smartCouponMode, adgroupsAddRequest.smartCouponMode)
         && Objects.equals(
-            this.isSmartDeliveryUpgradeProject, adgroupsAddRequest.isSmartDeliveryUpgradeProject);
+            this.isSmartDeliveryUpgradeProject, adgroupsAddRequest.isSmartDeliveryUpgradeProject)
+        && Objects.equals(this.nineImagesExpansion, adgroupsAddRequest.nineImagesExpansion);
   }
 
   @Override
@@ -1693,7 +1716,8 @@ public class AdgroupsAddRequest {
         enableSteadyExploration,
         smartTargetingMode,
         smartCouponMode,
-        isSmartDeliveryUpgradeProject);
+        isSmartDeliveryUpgradeProject,
+        nineImagesExpansion);
   }
 
   @Override

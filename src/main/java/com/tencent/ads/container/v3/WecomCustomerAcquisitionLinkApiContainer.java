@@ -22,6 +22,8 @@ import com.tencent.ads.exception.TencentAdsResponseException;
 import com.tencent.ads.model.v3.WecomCustomerAcquisitionLinkAddRequest;
 import com.tencent.ads.model.v3.WecomCustomerAcquisitionLinkAddResponse;
 import com.tencent.ads.model.v3.WecomCustomerAcquisitionLinkAddResponseData;
+import com.tencent.ads.model.v3.WecomCustomerAcquisitionLinkDeleteRequest;
+import com.tencent.ads.model.v3.WecomCustomerAcquisitionLinkDeleteResponse;
 import com.tencent.ads.model.v3.WecomCustomerAcquisitionLinkGetResponse;
 import com.tencent.ads.model.v3.WecomCustomerAcquisitionLinkGetResponseData;
 import com.tencent.ads.model.v3.WecomCustomerAcquisitionLinkUpdateRequest;
@@ -47,6 +49,24 @@ public class WecomCustomerAcquisitionLinkApiContainer extends ApiContainer {
         api.wecomCustomerAcquisitionLinkAdd(data, headerPair);
     handleResponse(gson.toJson(resp));
     return resp.getData();
+  }
+
+  /**
+   * 删除获客链接
+   *
+   * @param data (required)
+   * @return WecomCustomerAcquisitionLinkDeleteResponse
+   * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+   *     response body
+   */
+  public WecomCustomerAcquisitionLinkDeleteResponse wecomCustomerAcquisitionLinkDelete(
+      WecomCustomerAcquisitionLinkDeleteRequest data, Pair... headerPair)
+      throws ApiException, TencentAdsResponseException {
+    WecomCustomerAcquisitionLinkDeleteResponse resp =
+        api.wecomCustomerAcquisitionLinkDelete(data, headerPair);
+    handleResponse(gson.toJson(resp));
+
+    return resp;
   }
 
   /**

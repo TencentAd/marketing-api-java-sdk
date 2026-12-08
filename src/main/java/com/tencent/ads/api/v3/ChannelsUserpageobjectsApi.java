@@ -23,6 +23,7 @@ import com.tencent.ads.ProgressRequestBody;
 import com.tencent.ads.ProgressResponseBody;
 import com.tencent.ads.model.v3.AdContext;
 import com.tencent.ads.model.v3.ChannelsUserpageobjectsGetResponse;
+import com.tencent.ads.model.v3.FilteringStruct;
 import java.io.IOException;
 import java.lang.reflect.Type;
 import java.util.ArrayList;
@@ -61,6 +62,7 @@ public class ChannelsUserpageobjectsApi {
    * @param adContext (optional)
    * @param componentTypeList (optional)
    * @param componentUuid (optional)
+   * @param filtering (optional)
    * @param fields 返回参数的字段列表 (optional)
    * @param progressListener Progress listener
    * @param progressRequestListener Progress request listener
@@ -77,6 +79,7 @@ public class ChannelsUserpageobjectsApi {
       AdContext adContext,
       List<String> componentTypeList,
       String componentUuid,
+      List<FilteringStruct> filtering,
       List<String> fields,
       final ProgressResponseBody.ProgressListener progressListener,
       final ProgressRequestBody.ProgressRequestListener progressRequestListener,
@@ -109,6 +112,9 @@ public class ChannelsUserpageobjectsApi {
           apiClient.parameterToPairs("multi", "component_type_list", componentTypeList));
     if (componentUuid != null)
       localVarQueryParams.addAll(apiClient.parameterToPair("component_uuid", componentUuid));
+    if (filtering != null)
+      localVarCollectionQueryParams.addAll(
+          apiClient.parameterToPairs("multi", "filtering", filtering));
     if (fields != null)
       localVarCollectionQueryParams.addAll(apiClient.parameterToPairs("multi", "fields", fields));
 
@@ -172,6 +178,7 @@ public class ChannelsUserpageobjectsApi {
       AdContext adContext,
       List<String> componentTypeList,
       String componentUuid,
+      List<FilteringStruct> filtering,
       List<String> fields,
       final ProgressResponseBody.ProgressListener progressListener,
       final ProgressRequestBody.ProgressRequestListener progressRequestListener,
@@ -195,6 +202,7 @@ public class ChannelsUserpageobjectsApi {
             adContext,
             componentTypeList,
             componentUuid,
+            filtering,
             fields,
             progressListener,
             progressRequestListener,
@@ -214,6 +222,7 @@ public class ChannelsUserpageobjectsApi {
    * @param adContext (optional)
    * @param componentTypeList (optional)
    * @param componentUuid (optional)
+   * @param filtering (optional)
    * @param fields 返回参数的字段列表 (optional)
    * @return ChannelsUserpageobjectsGetResponse
    * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
@@ -229,6 +238,7 @@ public class ChannelsUserpageobjectsApi {
       AdContext adContext,
       List<String> componentTypeList,
       String componentUuid,
+      List<FilteringStruct> filtering,
       List<String> fields,
       Pair... headerPair)
       throws ApiException {
@@ -243,6 +253,7 @@ public class ChannelsUserpageobjectsApi {
             adContext,
             componentTypeList,
             componentUuid,
+            filtering,
             fields,
             headerPair);
     return resp.getData();
@@ -260,6 +271,7 @@ public class ChannelsUserpageobjectsApi {
    * @param adContext (optional)
    * @param componentTypeList (optional)
    * @param componentUuid (optional)
+   * @param filtering (optional)
    * @param fields 返回参数的字段列表 (optional)
    * @return ApiResponse&lt;ChannelsUserpageobjectsGetResponse&gt;
    * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
@@ -275,6 +287,7 @@ public class ChannelsUserpageobjectsApi {
       AdContext adContext,
       List<String> componentTypeList,
       String componentUuid,
+      List<FilteringStruct> filtering,
       List<String> fields,
       Pair... headerPair)
       throws ApiException {
@@ -289,6 +302,7 @@ public class ChannelsUserpageobjectsApi {
             adContext,
             componentTypeList,
             componentUuid,
+            filtering,
             fields,
             null,
             null,
@@ -309,6 +323,7 @@ public class ChannelsUserpageobjectsApi {
    * @param adContext (optional)
    * @param componentTypeList (optional)
    * @param componentUuid (optional)
+   * @param filtering (optional)
    * @param fields 返回参数的字段列表 (optional)
    * @param callback The callback to be executed when the API call finishes
    * @return The request call
@@ -324,6 +339,7 @@ public class ChannelsUserpageobjectsApi {
       AdContext adContext,
       List<String> componentTypeList,
       String componentUuid,
+      List<FilteringStruct> filtering,
       List<String> fields,
       final ApiCallback<ChannelsUserpageobjectsGetResponse> callback,
       Pair... headerPair)
@@ -361,6 +377,7 @@ public class ChannelsUserpageobjectsApi {
             adContext,
             componentTypeList,
             componentUuid,
+            filtering,
             fields,
             progressListener,
             progressRequestListener,

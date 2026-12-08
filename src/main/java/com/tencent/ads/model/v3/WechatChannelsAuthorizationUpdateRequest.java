@@ -42,6 +42,9 @@ public class WechatChannelsAuthorizationUpdateRequest {
   @SerializedName("authorization_certification_list")
   private List<Certification> authorizationCertificationList = null;
 
+  @SerializedName("authorization_sub_scope")
+  private WechatChannelsAuthSubScope authorizationSubScope = null;
+
   public WechatChannelsAuthorizationUpdateRequest accountId(Long accountId) {
     this.accountId = accountId;
     return this;
@@ -190,6 +193,26 @@ public class WechatChannelsAuthorizationUpdateRequest {
     this.authorizationCertificationList = authorizationCertificationList;
   }
 
+  public WechatChannelsAuthorizationUpdateRequest authorizationSubScope(
+      WechatChannelsAuthSubScope authorizationSubScope) {
+    this.authorizationSubScope = authorizationSubScope;
+    return this;
+  }
+
+  /**
+   * Get authorizationSubScope
+   *
+   * @return authorizationSubScope
+   */
+  @ApiModelProperty(value = "")
+  public WechatChannelsAuthSubScope getAuthorizationSubScope() {
+    return authorizationSubScope;
+  }
+
+  public void setAuthorizationSubScope(WechatChannelsAuthSubScope authorizationSubScope) {
+    this.authorizationSubScope = authorizationSubScope;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -215,7 +238,10 @@ public class WechatChannelsAuthorizationUpdateRequest {
             this.authorizationScope, wechatChannelsAuthorizationUpdateRequest.authorizationScope)
         && Objects.equals(
             this.authorizationCertificationList,
-            wechatChannelsAuthorizationUpdateRequest.authorizationCertificationList);
+            wechatChannelsAuthorizationUpdateRequest.authorizationCertificationList)
+        && Objects.equals(
+            this.authorizationSubScope,
+            wechatChannelsAuthorizationUpdateRequest.authorizationSubScope);
   }
 
   @Override
@@ -227,7 +253,8 @@ public class WechatChannelsAuthorizationUpdateRequest {
         authorizationTtl,
         authorizationRelationship,
         authorizationScope,
-        authorizationCertificationList);
+        authorizationCertificationList,
+        authorizationSubScope);
   }
 
   @Override

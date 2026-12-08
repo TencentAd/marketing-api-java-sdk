@@ -5,6 +5,7 @@ import com.tencent.ads.exception.TencentAdsResponseException;
 import com.tencent.ads.exception.TencentAdsSDKException;
 import com.tencent.ads.model.v3.*;
 import com.tencent.ads.model.v3.AdContext;
+import com.tencent.ads.model.v3.FilteringStruct;
 import com.tencent.ads.v3.TencentAds;
 import java.util.List;
 
@@ -33,6 +34,8 @@ public class GetChannelsUserpageobjects {
 
   public String componentUuid = null;
 
+  public List<FilteringStruct> filtering = null;
+
   public List<String> fields = null;
 
   public void init() {
@@ -59,6 +62,7 @@ public class GetChannelsUserpageobjects {
                 adContext,
                 componentTypeList,
                 componentUuid,
+                filtering,
                 fields);
     return response;
   }

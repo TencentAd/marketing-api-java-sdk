@@ -44,6 +44,15 @@ public class LinkDetailStruct {
   @SerializedName("department_id_list")
   private List<Long> departmentIdList = null;
 
+  @SerializedName("state")
+  private String state = null;
+
+  @SerializedName("tag_list")
+  private String tagList = null;
+
+  @SerializedName("welcome_msg")
+  private String welcomeMsg = null;
+
   public LinkDetailStruct linkId(String linkId) {
     this.linkId = linkId;
     return this;
@@ -193,6 +202,63 @@ public class LinkDetailStruct {
     this.departmentIdList = departmentIdList;
   }
 
+  public LinkDetailStruct state(String state) {
+    this.state = state;
+    return this;
+  }
+
+  /**
+   * Get state
+   *
+   * @return state
+   */
+  @ApiModelProperty(value = "")
+  public String getState() {
+    return state;
+  }
+
+  public void setState(String state) {
+    this.state = state;
+  }
+
+  public LinkDetailStruct tagList(String tagList) {
+    this.tagList = tagList;
+    return this;
+  }
+
+  /**
+   * Get tagList
+   *
+   * @return tagList
+   */
+  @ApiModelProperty(value = "")
+  public String getTagList() {
+    return tagList;
+  }
+
+  public void setTagList(String tagList) {
+    this.tagList = tagList;
+  }
+
+  public LinkDetailStruct welcomeMsg(String welcomeMsg) {
+    this.welcomeMsg = welcomeMsg;
+    return this;
+  }
+
+  /**
+   * Get welcomeMsg
+   *
+   * @return welcomeMsg
+   */
+  @ApiModelProperty(value = "")
+  public String getWelcomeMsg() {
+    return welcomeMsg;
+  }
+
+  public void setWelcomeMsg(String welcomeMsg) {
+    this.welcomeMsg = welcomeMsg;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -208,13 +274,25 @@ public class LinkDetailStruct {
         && Objects.equals(this.createTime, linkDetailStruct.createTime)
         && Objects.equals(this.skipVerify, linkDetailStruct.skipVerify)
         && Objects.equals(this.userIdList, linkDetailStruct.userIdList)
-        && Objects.equals(this.departmentIdList, linkDetailStruct.departmentIdList);
+        && Objects.equals(this.departmentIdList, linkDetailStruct.departmentIdList)
+        && Objects.equals(this.state, linkDetailStruct.state)
+        && Objects.equals(this.tagList, linkDetailStruct.tagList)
+        && Objects.equals(this.welcomeMsg, linkDetailStruct.welcomeMsg);
   }
 
   @Override
   public int hashCode() {
     return Objects.hash(
-        linkId, linkName, linkUrl, createTime, skipVerify, userIdList, departmentIdList);
+        linkId,
+        linkName,
+        linkUrl,
+        createTime,
+        skipVerify,
+        userIdList,
+        departmentIdList,
+        state,
+        tagList,
+        welcomeMsg);
   }
 
   @Override

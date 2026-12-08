@@ -84,6 +84,9 @@ public class ImagesGetListStruct {
   @SerializedName("aigc_flag")
   private AigcFlag aigcFlag = null;
 
+  @SerializedName("ai_declaration")
+  private AiDeclaration aiDeclaration = null;
+
   public ImagesGetListStruct imageId(String imageId) {
     this.imageId = imageId;
     return this;
@@ -483,6 +486,25 @@ public class ImagesGetListStruct {
     this.aigcFlag = aigcFlag;
   }
 
+  public ImagesGetListStruct aiDeclaration(AiDeclaration aiDeclaration) {
+    this.aiDeclaration = aiDeclaration;
+    return this;
+  }
+
+  /**
+   * Get aiDeclaration
+   *
+   * @return aiDeclaration
+   */
+  @ApiModelProperty(value = "")
+  public AiDeclaration getAiDeclaration() {
+    return aiDeclaration;
+  }
+
+  public void setAiDeclaration(AiDeclaration aiDeclaration) {
+    this.aiDeclaration = aiDeclaration;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -512,7 +534,8 @@ public class ImagesGetListStruct {
         && Objects.equals(this.status, imagesGetListStruct.status)
         && Objects.equals(this.sampleAspectRatio, imagesGetListStruct.sampleAspectRatio)
         && Objects.equals(this.similarityStatus, imagesGetListStruct.similarityStatus)
-        && Objects.equals(this.aigcFlag, imagesGetListStruct.aigcFlag);
+        && Objects.equals(this.aigcFlag, imagesGetListStruct.aigcFlag)
+        && Objects.equals(this.aiDeclaration, imagesGetListStruct.aiDeclaration);
   }
 
   @Override
@@ -538,7 +561,8 @@ public class ImagesGetListStruct {
         status,
         sampleAspectRatio,
         similarityStatus,
-        aigcFlag);
+        aigcFlag,
+        aiDeclaration);
   }
 
   @Override

@@ -4,7 +4,6 @@ import com.tencent.ads.ApiContextConfig;
 import com.tencent.ads.exception.TencentAdsResponseException;
 import com.tencent.ads.exception.TencentAdsSDKException;
 import com.tencent.ads.model.v3.*;
-import com.tencent.ads.model.v3.WechatShopAuthorizationValidationGetResponse;
 import com.tencent.ads.v3.TencentAds;
 import java.util.List;
 
@@ -31,9 +30,9 @@ public class GetWechatShopAuthorizationValidation {
 
   public void buildParams() {}
 
-  public WechatShopAuthorizationValidationGetResponse getWechatShopAuthorizationValidation()
+  public WechatShopAuthorizationValidationGetResponseData getWechatShopAuthorizationValidation()
       throws Exception {
-    WechatShopAuthorizationValidationGetResponse response =
+    WechatShopAuthorizationValidationGetResponseData response =
         tencentAds
             .wechatShopAuthorizationValidation()
             .wechatShopAuthorizationValidationGet(accountId, wechatChannelsShopId, fields);
@@ -45,7 +44,7 @@ public class GetWechatShopAuthorizationValidation {
       GetWechatShopAuthorizationValidation getWechatShopAuthorizationValidation =
           new GetWechatShopAuthorizationValidation();
       getWechatShopAuthorizationValidation.init();
-      WechatShopAuthorizationValidationGetResponse response =
+      WechatShopAuthorizationValidationGetResponseData response =
           getWechatShopAuthorizationValidation.getWechatShopAuthorizationValidation();
     } catch (TencentAdsResponseException e) {
       e.printStackTrace();

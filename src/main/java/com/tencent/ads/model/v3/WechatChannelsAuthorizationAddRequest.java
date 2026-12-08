@@ -42,6 +42,9 @@ public class WechatChannelsAuthorizationAddRequest {
   @SerializedName("authorization_ttl")
   private Long authorizationTtl = null;
 
+  @SerializedName("authorization_sub_scope")
+  private WechatChannelsAuthSubScope authorizationSubScope = null;
+
   public WechatChannelsAuthorizationAddRequest accountId(Long accountId) {
     this.accountId = accountId;
     return this;
@@ -190,6 +193,26 @@ public class WechatChannelsAuthorizationAddRequest {
     this.authorizationTtl = authorizationTtl;
   }
 
+  public WechatChannelsAuthorizationAddRequest authorizationSubScope(
+      WechatChannelsAuthSubScope authorizationSubScope) {
+    this.authorizationSubScope = authorizationSubScope;
+    return this;
+  }
+
+  /**
+   * Get authorizationSubScope
+   *
+   * @return authorizationSubScope
+   */
+  @ApiModelProperty(value = "")
+  public WechatChannelsAuthSubScope getAuthorizationSubScope() {
+    return authorizationSubScope;
+  }
+
+  public void setAuthorizationSubScope(WechatChannelsAuthSubScope authorizationSubScope) {
+    this.authorizationSubScope = authorizationSubScope;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -216,7 +239,10 @@ public class WechatChannelsAuthorizationAddRequest {
             this.authorizationBeginTime,
             wechatChannelsAuthorizationAddRequest.authorizationBeginTime)
         && Objects.equals(
-            this.authorizationTtl, wechatChannelsAuthorizationAddRequest.authorizationTtl);
+            this.authorizationTtl, wechatChannelsAuthorizationAddRequest.authorizationTtl)
+        && Objects.equals(
+            this.authorizationSubScope,
+            wechatChannelsAuthorizationAddRequest.authorizationSubScope);
   }
 
   @Override
@@ -228,7 +254,8 @@ public class WechatChannelsAuthorizationAddRequest {
         authorizationRelationship,
         authorizationScope,
         authorizationBeginTime,
-        authorizationTtl);
+        authorizationTtl,
+        authorizationSubScope);
   }
 
   @Override

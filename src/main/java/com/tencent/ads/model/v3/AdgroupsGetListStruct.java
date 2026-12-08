@@ -263,6 +263,9 @@ public class AdgroupsGetListStruct {
   @SerializedName("smart_targeting_status")
   private SmartTargetingStatus smartTargetingStatus = null;
 
+  @SerializedName("nine_images_expansion")
+  private NineImagesExpansion nineImagesExpansion = null;
+
   public AdgroupsGetListStruct targeting(ReadTargetingSetting targeting) {
     this.targeting = targeting;
     return this;
@@ -1825,6 +1828,25 @@ public class AdgroupsGetListStruct {
     this.smartTargetingStatus = smartTargetingStatus;
   }
 
+  public AdgroupsGetListStruct nineImagesExpansion(NineImagesExpansion nineImagesExpansion) {
+    this.nineImagesExpansion = nineImagesExpansion;
+    return this;
+  }
+
+  /**
+   * Get nineImagesExpansion
+   *
+   * @return nineImagesExpansion
+   */
+  @ApiModelProperty(value = "")
+  public NineImagesExpansion getNineImagesExpansion() {
+    return nineImagesExpansion;
+  }
+
+  public void setNineImagesExpansion(NineImagesExpansion nineImagesExpansion) {
+    this.nineImagesExpansion = nineImagesExpansion;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -1930,7 +1952,8 @@ public class AdgroupsGetListStruct {
         && Objects.equals(
             this.enableSteadyExploration, adgroupsGetListStruct.enableSteadyExploration)
         && Objects.equals(this.adxRealtimeType, adgroupsGetListStruct.adxRealtimeType)
-        && Objects.equals(this.smartTargetingStatus, adgroupsGetListStruct.smartTargetingStatus);
+        && Objects.equals(this.smartTargetingStatus, adgroupsGetListStruct.smartTargetingStatus)
+        && Objects.equals(this.nineImagesExpansion, adgroupsGetListStruct.nineImagesExpansion);
   }
 
   @Override
@@ -2015,7 +2038,8 @@ public class AdgroupsGetListStruct {
         industryValueExplore,
         enableSteadyExploration,
         adxRealtimeType,
-        smartTargetingStatus);
+        smartTargetingStatus,
+        nineImagesExpansion);
   }
 
   @Override

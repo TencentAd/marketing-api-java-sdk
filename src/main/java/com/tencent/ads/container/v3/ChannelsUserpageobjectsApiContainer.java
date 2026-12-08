@@ -22,6 +22,7 @@ import com.tencent.ads.exception.TencentAdsResponseException;
 import com.tencent.ads.model.v3.AdContext;
 import com.tencent.ads.model.v3.ChannelsUserpageobjectsGetResponse;
 import com.tencent.ads.model.v3.ChannelsUserpageobjectsGetResponseData;
+import com.tencent.ads.model.v3.FilteringStruct;
 import java.util.List;
 
 public class ChannelsUserpageobjectsApiContainer extends ApiContainer {
@@ -40,6 +41,7 @@ public class ChannelsUserpageobjectsApiContainer extends ApiContainer {
    * @param adContext (optional)
    * @param componentTypeList (optional)
    * @param componentUuid (optional)
+   * @param filtering (optional)
    * @param fields 返回参数的字段列表 (optional)
    * @return ChannelsUserpageobjectsGetResponse
    * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
@@ -55,6 +57,7 @@ public class ChannelsUserpageobjectsApiContainer extends ApiContainer {
       AdContext adContext,
       List<String> componentTypeList,
       String componentUuid,
+      List<FilteringStruct> filtering,
       List<String> fields,
       Pair... headerPair)
       throws ApiException, TencentAdsResponseException {
@@ -69,6 +72,7 @@ public class ChannelsUserpageobjectsApiContainer extends ApiContainer {
             adContext,
             componentTypeList,
             componentUuid,
+            filtering,
             fields,
             headerPair);
     handleResponse(gson.toJson(resp));

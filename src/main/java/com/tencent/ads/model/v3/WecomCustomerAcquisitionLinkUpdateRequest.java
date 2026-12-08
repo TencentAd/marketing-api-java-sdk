@@ -42,6 +42,15 @@ public class WecomCustomerAcquisitionLinkUpdateRequest {
   @SerializedName("skip_verify")
   private Boolean skipVerify = null;
 
+  @SerializedName("state")
+  private String state = null;
+
+  @SerializedName("tag_list")
+  private String tagList = null;
+
+  @SerializedName("welcome_msg")
+  private String welcomeMsg = null;
+
   public WecomCustomerAcquisitionLinkUpdateRequest accountId(Long accountId) {
     this.accountId = accountId;
     return this;
@@ -192,6 +201,63 @@ public class WecomCustomerAcquisitionLinkUpdateRequest {
     this.skipVerify = skipVerify;
   }
 
+  public WecomCustomerAcquisitionLinkUpdateRequest state(String state) {
+    this.state = state;
+    return this;
+  }
+
+  /**
+   * Get state
+   *
+   * @return state
+   */
+  @ApiModelProperty(value = "")
+  public String getState() {
+    return state;
+  }
+
+  public void setState(String state) {
+    this.state = state;
+  }
+
+  public WecomCustomerAcquisitionLinkUpdateRequest tagList(String tagList) {
+    this.tagList = tagList;
+    return this;
+  }
+
+  /**
+   * Get tagList
+   *
+   * @return tagList
+   */
+  @ApiModelProperty(value = "")
+  public String getTagList() {
+    return tagList;
+  }
+
+  public void setTagList(String tagList) {
+    this.tagList = tagList;
+  }
+
+  public WecomCustomerAcquisitionLinkUpdateRequest welcomeMsg(String welcomeMsg) {
+    this.welcomeMsg = welcomeMsg;
+    return this;
+  }
+
+  /**
+   * Get welcomeMsg
+   *
+   * @return welcomeMsg
+   */
+  @ApiModelProperty(value = "")
+  public String getWelcomeMsg() {
+    return welcomeMsg;
+  }
+
+  public void setWelcomeMsg(String welcomeMsg) {
+    this.welcomeMsg = welcomeMsg;
+  }
+
   @Override
   public boolean equals(java.lang.Object o) {
     if (this == o) {
@@ -209,13 +275,25 @@ public class WecomCustomerAcquisitionLinkUpdateRequest {
         && Objects.equals(this.userIdList, wecomCustomerAcquisitionLinkUpdateRequest.userIdList)
         && Objects.equals(
             this.departmentIdList, wecomCustomerAcquisitionLinkUpdateRequest.departmentIdList)
-        && Objects.equals(this.skipVerify, wecomCustomerAcquisitionLinkUpdateRequest.skipVerify);
+        && Objects.equals(this.skipVerify, wecomCustomerAcquisitionLinkUpdateRequest.skipVerify)
+        && Objects.equals(this.state, wecomCustomerAcquisitionLinkUpdateRequest.state)
+        && Objects.equals(this.tagList, wecomCustomerAcquisitionLinkUpdateRequest.tagList)
+        && Objects.equals(this.welcomeMsg, wecomCustomerAcquisitionLinkUpdateRequest.welcomeMsg);
   }
 
   @Override
   public int hashCode() {
     return Objects.hash(
-        accountId, corpId, linkId, linkName, userIdList, departmentIdList, skipVerify);
+        accountId,
+        corpId,
+        linkId,
+        linkName,
+        userIdList,
+        departmentIdList,
+        skipVerify,
+        state,
+        tagList,
+        welcomeMsg);
   }
 
   @Override

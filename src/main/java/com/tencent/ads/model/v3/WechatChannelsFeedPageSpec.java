@@ -30,8 +30,8 @@ public class WechatChannelsFeedPageSpec {
   @SerializedName("wechat_channels_account_id")
   private String wechatChannelsAccountId = null;
 
-  @SerializedName("export_native_drama_id")
-  private String exportNativeDramaId = null;
+  @SerializedName("native_drama_id")
+  private String nativeDramaId = null;
 
   @SerializedName("native_drama_sort_id")
   private Long nativeDramaSortId = null;
@@ -94,23 +94,23 @@ public class WechatChannelsFeedPageSpec {
     this.wechatChannelsAccountId = wechatChannelsAccountId;
   }
 
-  public WechatChannelsFeedPageSpec exportNativeDramaId(String exportNativeDramaId) {
-    this.exportNativeDramaId = exportNativeDramaId;
+  public WechatChannelsFeedPageSpec nativeDramaId(String nativeDramaId) {
+    this.nativeDramaId = nativeDramaId;
     return this;
   }
 
   /**
-   * Get exportNativeDramaId
+   * Get nativeDramaId
    *
-   * @return exportNativeDramaId
+   * @return nativeDramaId
    */
   @ApiModelProperty(value = "")
-  public String getExportNativeDramaId() {
-    return exportNativeDramaId;
+  public String getNativeDramaId() {
+    return nativeDramaId;
   }
 
-  public void setExportNativeDramaId(String exportNativeDramaId) {
-    this.exportNativeDramaId = exportNativeDramaId;
+  public void setNativeDramaId(String nativeDramaId) {
+    this.nativeDramaId = nativeDramaId;
   }
 
   public WechatChannelsFeedPageSpec nativeDramaSortId(Long nativeDramaSortId) {
@@ -145,14 +145,14 @@ public class WechatChannelsFeedPageSpec {
         && Objects.equals(this.actionButton, wechatChannelsFeedPageSpec.actionButton)
         && Objects.equals(
             this.wechatChannelsAccountId, wechatChannelsFeedPageSpec.wechatChannelsAccountId)
-        && Objects.equals(this.exportNativeDramaId, wechatChannelsFeedPageSpec.exportNativeDramaId)
+        && Objects.equals(this.nativeDramaId, wechatChannelsFeedPageSpec.nativeDramaId)
         && Objects.equals(this.nativeDramaSortId, wechatChannelsFeedPageSpec.nativeDramaSortId);
   }
 
   @Override
   public int hashCode() {
     return Objects.hash(
-        feedId, actionButton, wechatChannelsAccountId, exportNativeDramaId, nativeDramaSortId);
+        feedId, actionButton, wechatChannelsAccountId, nativeDramaId, nativeDramaSortId);
   }
 
   @Override
